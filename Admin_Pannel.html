@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card
+        {
+            display: flex;
+            justify-content: space-around;
+            /* align-items: center; */
+            /* align-content: center; */
+        }
+        .card1
+        {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            gap: 30px;
+            /* align-items: center; */
+            /* align-content: center; */
+        }
+        .curv
+        {
+            border-radius: 15px;
+        }
+        .margin
+        {
+            padding: 10px;
+            padding-left: 40px;
+            padding-right: 40px;
+            
+            
+        }
+        h1
+        {
+            height: auto;
+        }
+        *
+        {
+            padding: 0px;
+            margin: 0px;
+        }
+        .pad
+        {
+            padding-right: 25%;
+        }
+
+        .box:hover{
+            box-shadow: 20px 4px 100px rgba(10, 6, 209, 0.2);
+            transform: rotate(45deg);
+        }
+        .box
+        {
+            transition: ease-in 300ms;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="card">
+            <div class="card1 box" style="background-color: black; padding: 20px; width: 400px; height:700px;">
+                <h1 style="color: azure;">Admin Pannel</h1>
+                <a  style="color: azure; text-decoration: none; padding: 20px; "   href="#">Dashboard</a>
+                <a  style="color: azure; text-decoration: none; padding: 20px; "   href="#">Dashboard</a>
+                <a  style="color: azure; text-decoration: none; padding: 20px; "   href="#">Dashboard</a>
+                <a  style="color: azure; text-decoration: none; padding: 20px; "   href="#">Dashboard</a>
+            </div>
+            <div class="card1 margin" style="background-color:rgb(176, 190, 190); padding: 30px;">
+                <div class="card box curv margin" style="background-color: whitesmoke; justify-content: space-between; align-items: center;">
+                    <h1>Dashboard</h1>
+                    <p>Welcome.Admin</p>
+                </div>
+                <div class="card margin" >
+                    <div class="card1 box  curv margin" style="  background-color: whitesmoke; width: 15%; ">
+                        <p>Total Students</p>
+                        <h1 style="color: blue;">1,250</h1>
+                    </div>
+                     <div class="card1 box   curv margin" style="background-color: whitesmoke; width: 15%;">
+                        <p>Total Students</p>
+                        <h1 style="color: blue;">1,250</h1>
+                    </div>
+                     <div class="card1 box  curv margin" style="background-color: whitesmoke; width: 15%; ">
+                        <p>Total Students</p>
+                        <h1 style="color: blue;">1,250</h1>
+                    </div>
+                     <div class="card1 box  curv margin" style="background-color: whitesmoke; width: 15%; ">
+                        <p>Total Students</p>
+                        <h1 style="color: blue;">1,250</h1>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card1 box  curv margin" style=" width: 220%;background-color: whitesmoke; ">
+                        <h1 style="padding-top: 15px;">Recent Enrollments</h1>
+                        <div class="card" style="justify-content:flex-start;">
+                            <strong class="pad">Name</strong>
+                            <strong class="pad">Course</strong>
+                            <strong class="pad">Status</strong>
+
+                        </div>
+                        <hr>
+                         <div class="card" style="justify-content:flex-start;">
+                            <p class="pad">Name</p>
+                            <p class="pad">Course</p>
+                            <p class="pad">Status</p>
+
+                        </div>
+                        <hr>
+                         <div class="card" style="justify-content:flex-start;">
+                            <p class="pad">Name</p>
+                            <p class="pad">Course</p>
+                            <p class="pad">Status</p>
+
+                        </div>
+                        <hr>
+                    </div>
+                    <div class="card1 box  curv margin" style="margin-left: 30px;  background-color: whitesmoke;padding: 30px; ">
+                        <h1>Notice</h1>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Culpa, dignissimos esse consequuntur sit qui vel corrupti, consectetur blanditiis placeat officiis nulla, autem delectus pariatur laudantium officia reiciendis maiores asperiores ipsum.
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
